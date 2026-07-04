@@ -5,8 +5,8 @@
 - check [localstack.cloud](https://www.localstack.cloud/)
 
 ## azure miniblue
-- check the [mini
-- blue project](https://github.com/moabukar/miniblue)
+- check the [miniblue project](https://github.com/moabukar/miniblue)
+
 
 ## aws floci
 - check the [floci project](https://github.com/floci-io/floci)
