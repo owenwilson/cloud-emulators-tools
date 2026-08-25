@@ -21,3 +21,8 @@
 
 - vaultS3 is a self-hosted, S3-compatible object store in a single binary under 80 MB of RAM
 - check out [s3 compatible object storage](https://vaults3.com/)
+
+## MinIo
+
+- MinIO offers high-performance, S3 compatible object storage. Native to Kubernetes, MinIO is the only object storage suite available on every public cloud, every Kubernetes distribution, the private cloud and the edge. MinIO is software-defined and is 100% open source under GNU AGPL v3.
+- check out [official website MinIO](https://www.min.io/)
